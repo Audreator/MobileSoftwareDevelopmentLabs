@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#256B5B</color>
+    <color name="primary_dark">#17483D</color>
+    <color name="accent">#E39B4A</color>
+    <color name="window_background">#F6F7F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#202622</color>
+    <color name="text_secondary">#6D7772</color>
+    <color name="text_hint">#98A29D</color>
+    <color name="divider">#E1E6E2</color>
+    <color name="search_background">#EDF1EE</color>
+    <color name="category_default">#8A938E</color>
+    <color name="category_work">#3F6FB6</color>
+    <color name="category_study">#2E8B57</color>
+    <color name="category_life">#D9822B</color>
+    <color name="category_idea">#7E57C2</color>
+</resources>
