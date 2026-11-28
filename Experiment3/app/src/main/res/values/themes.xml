@@ -11,6 +11,7 @@
         <item name="colorPrimary">@color/menu_bar</item>
         <item name="colorPrimaryVariant">@color/menu_bar_dark</item>
         <item name="colorOnPrimary">@color/menu_bar_text</item>
+        <item name="android:statusBarColor">@android:color/black</item>
     </style>
 
     <style name="Theme.Experiment3.ActionMode" parent="Theme.MaterialComponents.Light.DarkActionBar">
