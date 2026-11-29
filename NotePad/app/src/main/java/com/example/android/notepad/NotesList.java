@@ -287,13 +287,16 @@ public class NotesList extends ListActivity {
         MenuItem sortItem = menu.findItem(R.id.menu_sort);
         if (sortItem != null && sortItem.hasSubMenu()) {
             boolean sortByTitle = NotePad.Notes.SORT_ORDER_TITLE.equals(mSortOrder);
-            MenuItem modified = sortItem.getSubMenu().findItem(R.id.menu_sort_modified);
-            MenuItem title = sortItem.getSubMenu().findItem(R.id.menu_sort_title);
-            if (modified != null) {
-                modified.setChecked(!sortByTitle);
-            }
-            if (title != null) {
-                title.setChecked(sortByTitle);
+            Menu sub = sortItem.getSubMenu();
+            MenuItem modified = sub.findItem(R.id.menu_sort_modified);
+            MenuItem title = sub.findItem(R.id.menu_sort_title);
+            sub.setGroupCheckable(0, true, true);
+            if (modified != null && title != null) {
+                if (sortByTitle) {
+                    title.setChecked(true);
+                } else {
+                    modified.setChecked(true);
+                }
             }
         }
 
