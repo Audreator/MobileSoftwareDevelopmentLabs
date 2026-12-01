@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Experiment4</string>
+    <string name="title_photo">图片选择</string>
+    <string name="title_toolbox">Intent 工具箱</string>
+    <string name="menu_photo">实验一：图片选择</string>
+    <string name="menu_toolbox">实验二：Intent 工具箱</string>
+    <string name="pick_image">选择图片</string>
+    <string name="pick_again">重新选择</string>
+    <string name="no_image">暂无图片</string>
+    <string name="btn_open_web">打开网页</string>
+    <string name="btn_dial">打开拨号界面</string>
+    <string name="btn_sms">编辑短信</string>
+    <string name="btn_map">打开地图</string>
+    <string name="btn_email">编辑邮件</string>
+    <string name="btn_share">分享文本</string>
+    <string name="btn_settings">打开系统设置</string>
+    <string name="no_app">未找到可处理该操作的应用</string>
+    <string name="sms_body">你好，这是一条测试短信</string>
+    <string name="map_address">厦门大学</string>
+    <string name="email_to">someone@example.com</string>
+    <string name="email_subject">实验四测试邮件</string>
+    <string name="email_body">这是一封通过 Intent 打开的测试邮件</string>
+    <string name="share_text">这是通过 Intent 分享的文本</string>
+    <string name="share_title">分享文本</string>
+</resources>
